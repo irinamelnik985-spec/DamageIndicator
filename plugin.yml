@@ -1,0 +1,14 @@
+name: DamageIndicator
+version: 1.0
+main: dev.wardenind.DamageIndicator
+api-version: '1.21'
+description: Показывает урон над головой моба
+commands:
+  di:
+    description: Управление DamageIndicator
+    usage: /di reload
+    permission: damageindicator.reload
+permissions:
+  damageindicator.reload:
+    description: Перезагрузка конфига
+    default: op
